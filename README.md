@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [사이트를 껐다 켜도 로그인이 유지되는 이유: 쿠키는 브라우저가 매번 붙여 보내는 쪽지다](https://vortex21997.github.io/posts/login-stays-after-closing-site-cookie/) <sub>2026.11.29</sub>
+- [21칸이 또 모두 찼는데, 금요일 아침만 요일표와 달랐다](https://vortex21997.github.io/posts/week-two-fallback-once-friday/) <sub>2026.11.29</sub>
 - [파일 맨 앞의 FF FE는 무엇인가: UTF-16과 BOM을 바이트로 보기](https://vortex21997.github.io/posts/utf16-bom-ff-fe-bytes/) <sub>2026.11.28</sub>
 - [램을 4GB 꽂았는데 3GB대만 보이는 이유: 32비트가 셀 수 있는 주소는 4GiB까지다](https://vortex21997.github.io/posts/32bit-windows-4gb-ram-only-3gb-usable/) <sub>2026.11.28</sub>
-- [.gitignore에 넣었는데 git status에 계속 뜰 때: 이미 추적 중인 파일은 무시되지 않는다](https://vortex21997.github.io/posts/gitignore-already-tracked-file-still-in-status/) <sub>2026.11.28</sub>
-- [curl &lpar;60&rpar; 에러가 두 가지 메시지로 나올 때: 발급자를 모르는 것과 호스트 이름이 안 맞는 것](https://vortex21997.github.io/posts/curl-error-60-issuer-vs-hostname-mismatch/) <sub>2026.11.27</sub>
-- [같은 100MB인데 작은 파일 1만 개는 복사가 더 오래 걸리는 이유](https://vortex21997.github.io/posts/many-small-files-copy-slower-than-one-big-file/) <sub>2026.11.27</sub><!-- BLOG-POST-LIST:END -->
+- [.gitignore에 넣었는데 git status에 계속 뜰 때: 이미 추적 중인 파일은 무시되지 않는다](https://vortex21997.github.io/posts/gitignore-already-tracked-file-still-in-status/) <sub>2026.11.28</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
