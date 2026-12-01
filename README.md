@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [1GB를 할당했는데 RSS가 8MB뿐인 이유: 페이지는 처음 건드릴 때 배정된다](https://vortex21997.github.io/posts/mmap-1gb-rss-small-page-fault/) <sub>2026.11.30</sub>
 - [영어 파일 이름은 255자까지 되는데 한글은 85자에서 막히는 이유: &#39;File name too long&#39;](https://vortex21997.github.io/posts/korean-filename-85-chars-255-bytes/) <sub>2026.11.30</sub>
 - [claude mcp list에 &#39;Pending approval&#39;이 계속 뜰 때: enabledMcpjsonServers를 써도 안 되는 이유](https://vortex21997.github.io/posts/mcp-json-pending-approval-workspace-trust/) <sub>2026.11.30</sub>
 - [LIMIT 20 OFFSET 900000이 뒤 페이지로 갈수록 느린 이유: 건너뛴 행도 읽는다](https://vortex21997.github.io/posts/sqlite-limit-offset-slow-keyset-pagination/) <sub>2026.11.29</sub>
-- [사이트를 껐다 켜도 로그인이 유지되는 이유: 쿠키는 브라우저가 매번 붙여 보내는 쪽지다](https://vortex21997.github.io/posts/login-stays-after-closing-site-cookie/) <sub>2026.11.29</sub>
-- [21칸이 또 모두 찼는데, 금요일 아침만 요일표와 달랐다](https://vortex21997.github.io/posts/week-two-fallback-once-friday/) <sub>2026.11.29</sub><!-- BLOG-POST-LIST:END -->
+- [사이트를 껐다 켜도 로그인이 유지되는 이유: 쿠키는 브라우저가 매번 붙여 보내는 쪽지다](https://vortex21997.github.io/posts/login-stays-after-closing-site-cookie/) <sub>2026.11.29</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
