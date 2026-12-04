@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [description을 길게 썼는데 글 목록에서는 두 줄에서 잘릴 때: 글자 수가 아니라 폭이 정한다](https://vortex21997.github.io/posts/chirpy-description-two-line-clamp-list/) <sub>2026.12.04</sub>
+- [heapq에 넣은 리스트를 출력했더니 정렬이 안 돼 있을 때: 힙은 &#39;맨 앞만&#39; 최솟값이다](https://vortex21997.github.io/posts/python-heapq-list-not-sorted/) <sub>2026.12.03</sub>
+- [내 컴퓨터에서 켠 사이트가 폰에서는 안 열리는 이유: localhost는 &#39;나 자신&#39;이라는 뜻이다](https://vortex21997.github.io/posts/localhost-site-not-opening-on-phone/) <sub>2026.12.03</sub>
 - [-7 % 3이 C에서는 -1, 파이썬에서는 2인 이유: 음수 나눗셈은 0 쪽으로 자르나 내림하나](https://vortex21997.github.io/posts/negative-division-modulo-c-vs-python/) <sub>2026.12.02</sub>
-- [JPG를 다시 저장할 때마다 화질이 떨어질까: 첫 저장이 가장 크게 깎이고, 편집하면 계속 깎인다](https://vortex21997.github.io/posts/jpg-resave-quality-loss-generation/) <sub>2026.12.02</sub>
-- [yamllint가 워크플로의 on:에 &#39;truthy value should be one of [false, true]&#39;를 띄울 때](https://vortex21997.github.io/posts/yamllint-truthy-on-github-actions-workflow/) <sub>2026.12.02</sub>
-- [curl &lpar;18&rpar; transfer closed with 900 bytes remaining to read: 응답이 중간에 끊겼을 때](https://vortex21997.github.io/posts/curl-18-transfer-closed-remaining-to-read/) <sub>2026.12.01</sub>
-- [4K 모니터를 샀는데 60Hz가 안 나오는 이유: 화면 한 장은 25MB, 1초에 60장](https://vortex21997.github.io/posts/4k-60hz-frame-size-cable-bandwidth/) <sub>2026.12.01</sub><!-- BLOG-POST-LIST:END -->
+- [JPG를 다시 저장할 때마다 화질이 떨어질까: 첫 저장이 가장 크게 깎이고, 편집하면 계속 깎인다](https://vortex21997.github.io/posts/jpg-resave-quality-loss-generation/) <sub>2026.12.02</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
