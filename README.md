@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [파일을 지웠는데 여유 공간이 그대로인 이유: 프로그램이 아직 그 파일을 열고 있다](https://vortex21997.github.io/posts/deleted-file-space-not-freed-open-process/) <sub>2026.12.05</sub>
+- [git commit이 &#39;Author identity unknown&#39;으로 멈출 때: user.name만 넣어서는 안 된다](https://vortex21997.github.io/posts/git-commit-author-identity-unknown/) <sub>2026.12.05</sub>
 - [EXPLAIN QUERY PLAN의 USING COVERING INDEX: 테이블을 아예 읽지 않는다는 뜻](https://vortex21997.github.io/posts/sqlite-covering-index-explain-plan/) <sub>2026.12.04</sub>
 - [같은 파일을 두 번째 열면 더 빠른 이유: 메모리에 남아 있는 읽기 캐시](https://vortex21997.github.io/posts/second-file-open-faster-page-cache/) <sub>2026.12.04</sub>
-- [description을 길게 썼는데 글 목록에서는 두 줄에서 잘릴 때: 글자 수가 아니라 폭이 정한다](https://vortex21997.github.io/posts/chirpy-description-two-line-clamp-list/) <sub>2026.12.04</sub>
-- [heapq에 넣은 리스트를 출력했더니 정렬이 안 돼 있을 때: 힙은 &#39;맨 앞만&#39; 최솟값이다](https://vortex21997.github.io/posts/python-heapq-list-not-sorted/) <sub>2026.12.03</sub>
-- [내 컴퓨터에서 켠 사이트가 폰에서는 안 열리는 이유: localhost는 &#39;나 자신&#39;이라는 뜻이다](https://vortex21997.github.io/posts/localhost-site-not-opening-on-phone/) <sub>2026.12.03</sub><!-- BLOG-POST-LIST:END -->
+- [description을 길게 썼는데 글 목록에서는 두 줄에서 잘릴 때: 글자 수가 아니라 폭이 정한다](https://vortex21997.github.io/posts/chirpy-description-two-line-clamp-list/) <sub>2026.12.04</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
