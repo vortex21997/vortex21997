@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [curl -C -가 &#39;HTTP server doesn&#39;t seem to support byte ranges&#39;로 실패할 때: Range와 206](https://vortex21997.github.io/posts/curl-resume-33-http-range-206/) <sub>2026.12.06</sub>
 - [주소를 복사했더니 한글이 %EC%95%88%EB%85%95으로 바뀌는 이유: 주소에는 글자가 아니라 바이트를 적는다](https://vortex21997.github.io/posts/korean-url-percent-encoding/) <sub>2026.12.06</sub>
 - [21칸 중 20칸: 목요일 아침이 비었는데, 기록에는 이유가 없다](https://vortex21997.github.io/posts/week-three-thursday-morning-empty/) <sub>2026.12.06</sub>
 - [파이썬 print 출력이 파이프나 로그 파일에서는 한참 뒤에 나오는 이유: stdout 버퍼링을 strace로 보기](https://vortex21997.github.io/posts/python-print-buffered-pipe-output-delayed/) <sub>2026.12.05</sub>
-- [파일을 지웠는데 여유 공간이 그대로인 이유: 프로그램이 아직 그 파일을 열고 있다](https://vortex21997.github.io/posts/deleted-file-space-not-freed-open-process/) <sub>2026.12.05</sub>
-- [git commit이 &#39;Author identity unknown&#39;으로 멈출 때: user.name만 넣어서는 안 된다](https://vortex21997.github.io/posts/git-commit-author-identity-unknown/) <sub>2026.12.05</sub><!-- BLOG-POST-LIST:END -->
+- [파일을 지웠는데 여유 공간이 그대로인 이유: 프로그램이 아직 그 파일을 열고 있다](https://vortex21997.github.io/posts/deleted-file-space-not-freed-open-process/) <sub>2026.12.05</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
