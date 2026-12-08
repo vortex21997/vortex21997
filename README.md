@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Jekyll 사이트에 CLAUDE.md가 그대로 공개될 때: 프런트 매터 없는 .md는 정적 파일로 복사된다](https://vortex21997.github.io/posts/jekyll-claude-md-published-as-static-file/) <sub>2026.12.08</sub>
+- [JSON으로 받은 19자리 ID의 끝자리가 바뀔 때: double은 2^53부터 정수를 건너뛴다](https://vortex21997.github.io/posts/js-large-id-last-digits-changed-2-53/) <sub>2026.12.07</sub>
 - [20000mAh 보조배터리로 5000mAh 폰을 4번 못 채우는 이유: mAh는 전하량, 에너지는 Wh](https://vortex21997.github.io/posts/powerbank-20000mah-phone-charges/) <sub>2026.12.07</sub>
 - [서브에이전트의 max_turns·disallowed_tools가 안 먹을 때: frontmatter는 camelCase만 인식한다](https://vortex21997.github.io/posts/claude-subagent-frontmatter-snake-case-ignored/) <sub>2026.12.07</sub>
-- [curl -C -가 &#39;HTTP server doesn&#39;t seem to support byte ranges&#39;로 실패할 때: Range와 206](https://vortex21997.github.io/posts/curl-resume-33-http-range-206/) <sub>2026.12.06</sub>
-- [주소를 복사했더니 한글이 %EC%95%88%EB%85%95으로 바뀌는 이유: 주소에는 글자가 아니라 바이트를 적는다](https://vortex21997.github.io/posts/korean-url-percent-encoding/) <sub>2026.12.06</sub>
-- [21칸 중 20칸: 목요일 아침이 비었는데, 기록에는 이유가 없다](https://vortex21997.github.io/posts/week-three-thursday-morning-empty/) <sub>2026.12.06</sub><!-- BLOG-POST-LIST:END -->
+- [curl -C -가 &#39;HTTP server doesn&#39;t seem to support byte ranges&#39;로 실패할 때: Range와 206](https://vortex21997.github.io/posts/curl-resume-33-http-range-206/) <sub>2026.12.06</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
