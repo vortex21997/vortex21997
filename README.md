@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [SQLite에 FOREIGN KEY를 걸었는데 없는 부모 행이 그냥 들어갈 때: PRAGMA foreign_keys는 연결마다 켠다](https://vortex21997.github.io/posts/sqlite-foreign-key-not-enforced-pragma/) <sub>2026.12.08</sub>
+- [파일 이름에 ? * : 가 안 들어가는 이유: 리눅스에서는 만들어지는데 윈도우에서는 막힌다](https://vortex21997.github.io/posts/windows-filename-forbidden-characters/) <sub>2026.12.08</sub>
 - [Jekyll 사이트에 CLAUDE.md가 그대로 공개될 때: 프런트 매터 없는 .md는 정적 파일로 복사된다](https://vortex21997.github.io/posts/jekyll-claude-md-published-as-static-file/) <sub>2026.12.08</sub>
 - [JSON으로 받은 19자리 ID의 끝자리가 바뀔 때: double은 2^53부터 정수를 건너뛴다](https://vortex21997.github.io/posts/js-large-id-last-digits-changed-2-53/) <sub>2026.12.07</sub>
-- [20000mAh 보조배터리로 5000mAh 폰을 4번 못 채우는 이유: mAh는 전하량, 에너지는 Wh](https://vortex21997.github.io/posts/powerbank-20000mah-phone-charges/) <sub>2026.12.07</sub>
-- [서브에이전트의 max_turns·disallowed_tools가 안 먹을 때: frontmatter는 camelCase만 인식한다](https://vortex21997.github.io/posts/claude-subagent-frontmatter-snake-case-ignored/) <sub>2026.12.07</sub>
-- [curl -C -가 &#39;HTTP server doesn&#39;t seem to support byte ranges&#39;로 실패할 때: Range와 206](https://vortex21997.github.io/posts/curl-resume-33-http-range-206/) <sub>2026.12.06</sub><!-- BLOG-POST-LIST:END -->
+- [20000mAh 보조배터리로 5000mAh 폰을 4번 못 채우는 이유: mAh는 전하량, 에너지는 Wh](https://vortex21997.github.io/posts/powerbank-20000mah-phone-charges/) <sub>2026.12.07</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
