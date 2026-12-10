@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [df에는 공간이 남았는데 &#39;No space left on device&#39;가 날 때: 용량이 아니라 inode가 다 찬 경우](https://vortex21997.github.io/posts/enospc-df-free-space-but-inodes-exhausted/) <sub>2026.12.10</sub>
+- [부드러워야 할 그라데이션에 줄무늬가 보이는 이유: 색 한 가지는 256단계뿐이다](https://vortex21997.github.io/posts/gradient-banding-8bit-256-levels/) <sub>2026.12.10</sub>
+- [Gemini CLI에서 .geminiignore에 적은 파일을 셸 도구는 읽을 수 있나: 소스로 본 적용 범위](https://vortex21997.github.io/posts/gemini-cli-geminiignore-shell-still-reads/) <sub>2026.12.10</sub>
 - [RecursionError: maximum recursion depth exceeded가 1000번째에서 나는 이유: 재귀 한도와 호출 스택](https://vortex21997.github.io/posts/python-recursionerror-limit-1000-stack/) <sub>2026.12.09</sub>
-- [사이트 주소를 IP로 바꿀 때 내 컴퓨터는 어디부터 찾나: hosts 파일이 DNS보다 먼저다](https://vortex21997.github.io/posts/hosts-file-checked-before-dns/) <sub>2026.12.09</sub>
-- [Actions에서 deploy 잡이 회색 &#39;skipped&#39;로 뜰 때: needs로 이어진 앞 잡의 실패 찾기](https://vortex21997.github.io/posts/actions-deploy-job-skipped-needs-build-failed/) <sub>2026.12.09</sub>
-- [SQLite에 FOREIGN KEY를 걸었는데 없는 부모 행이 그냥 들어갈 때: PRAGMA foreign_keys는 연결마다 켠다](https://vortex21997.github.io/posts/sqlite-foreign-key-not-enforced-pragma/) <sub>2026.12.08</sub>
-- [파일 이름에 ? * : 가 안 들어가는 이유: 리눅스에서는 만들어지는데 윈도우에서는 막힌다](https://vortex21997.github.io/posts/windows-filename-forbidden-characters/) <sub>2026.12.08</sub><!-- BLOG-POST-LIST:END -->
+- [사이트 주소를 IP로 바꿀 때 내 컴퓨터는 어디부터 찾나: hosts 파일이 DNS보다 먼저다](https://vortex21997.github.io/posts/hosts-file-checked-before-dns/) <sub>2026.12.09</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
