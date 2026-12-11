@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [컨테이너 안 프로세스가 SIGTERM에 안 죽을 때: PID 1은 핸들러가 없는 신호를 무시한다](https://vortex21997.github.io/posts/pid1-ignores-sigterm-no-handler/) <sub>2026.12.11</sub>
+- [작업 관리자에 프로세스가 수백 개인데 CPU는 왜 거의 놀고 있나: 대부분은 &#39;기다리는 중&#39;이다](https://vortex21997.github.io/posts/many-processes-cpu-idle/) <sub>2026.12.11</sub>
+- [git pull --rebase가 &#39;cannot pull with rebase: You have unstaged changes&#39;로 멈출 때: 커밋·stash·--autostash](https://vortex21997.github.io/posts/git-pull-rebase-unstaged-changes-autostash/) <sub>2026.12.11</sub>
 - [df에는 공간이 남았는데 &#39;No space left on device&#39;가 날 때: 용량이 아니라 inode가 다 찬 경우](https://vortex21997.github.io/posts/enospc-df-free-space-but-inodes-exhausted/) <sub>2026.12.10</sub>
-- [부드러워야 할 그라데이션에 줄무늬가 보이는 이유: 색 한 가지는 256단계뿐이다](https://vortex21997.github.io/posts/gradient-banding-8bit-256-levels/) <sub>2026.12.10</sub>
-- [Gemini CLI에서 .geminiignore에 적은 파일을 셸 도구는 읽을 수 있나: 소스로 본 적용 범위](https://vortex21997.github.io/posts/gemini-cli-geminiignore-shell-still-reads/) <sub>2026.12.10</sub>
-- [RecursionError: maximum recursion depth exceeded가 1000번째에서 나는 이유: 재귀 한도와 호출 스택](https://vortex21997.github.io/posts/python-recursionerror-limit-1000-stack/) <sub>2026.12.09</sub>
-- [사이트 주소를 IP로 바꿀 때 내 컴퓨터는 어디부터 찾나: hosts 파일이 DNS보다 먼저다](https://vortex21997.github.io/posts/hosts-file-checked-before-dns/) <sub>2026.12.09</sub><!-- BLOG-POST-LIST:END -->
+- [부드러워야 할 그라데이션에 줄무늬가 보이는 이유: 색 한 가지는 256단계뿐이다](https://vortex21997.github.io/posts/gradient-banding-8bit-256-levels/) <sub>2026.12.10</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
