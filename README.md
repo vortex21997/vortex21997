@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [파일을 고쳤는데 서버가 304 Not Modified를 줄 때: Last-Modified는 초 단위라서 같은 초의 수정이 가려진다](https://vortex21997.github.io/posts/http-304-if-modified-since-same-second/) <sub>2026.12.12</sub>
+- [컴퓨터 시계가 틀리면 https 사이트가 안 열리는 이유: 인증서에는 유효 기간이 있다](https://vortex21997.github.io/posts/wrong-clock-https-certificate-expired/) <sub>2026.12.12</sub>
+- [git pull이 &#39;fatal: refusing to merge unrelated histories&#39;로 거절될 때: 공통 조상이 없다는 뜻](https://vortex21997.github.io/posts/git-refusing-to-merge-unrelated-histories/) <sub>2026.12.12</sub>
 - [컨테이너 안 프로세스가 SIGTERM에 안 죽을 때: PID 1은 핸들러가 없는 신호를 무시한다](https://vortex21997.github.io/posts/pid1-ignores-sigterm-no-handler/) <sub>2026.12.11</sub>
-- [작업 관리자에 프로세스가 수백 개인데 CPU는 왜 거의 놀고 있나: 대부분은 &#39;기다리는 중&#39;이다](https://vortex21997.github.io/posts/many-processes-cpu-idle/) <sub>2026.12.11</sub>
-- [git pull --rebase가 &#39;cannot pull with rebase: You have unstaged changes&#39;로 멈출 때: 커밋·stash·--autostash](https://vortex21997.github.io/posts/git-pull-rebase-unstaged-changes-autostash/) <sub>2026.12.11</sub>
-- [df에는 공간이 남았는데 &#39;No space left on device&#39;가 날 때: 용량이 아니라 inode가 다 찬 경우](https://vortex21997.github.io/posts/enospc-df-free-space-but-inodes-exhausted/) <sub>2026.12.10</sub>
-- [부드러워야 할 그라데이션에 줄무늬가 보이는 이유: 색 한 가지는 256단계뿐이다](https://vortex21997.github.io/posts/gradient-banding-8bit-256-levels/) <sub>2026.12.10</sub><!-- BLOG-POST-LIST:END -->
+- [작업 관리자에 프로세스가 수백 개인데 CPU는 왜 거의 놀고 있나: 대부분은 &#39;기다리는 중&#39;이다](https://vortex21997.github.io/posts/many-processes-cpu-idle/) <sub>2026.12.11</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
