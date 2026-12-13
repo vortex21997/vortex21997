@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [char 2개와 int 1개짜리 구조체의 sizeof가 6이 아니라 12인 이유: 정렬 패딩을 바이트로 보기](https://vortex21997.github.io/posts/c-struct-sizeof-padding-bytes/) <sub>2026.12.13</sub>
+- [사진의 dpi를 72에서 300으로 바꾸면 더 선명해질까: 픽셀은 그대로, 바뀌는 건 &#39;인쇄 크기&#39; 숫자뿐](https://vortex21997.github.io/posts/dpi-300-does-not-change-pixels/) <sub>2026.12.13</sub>
+- [21칸 중 21칸: 목요일 아침은 채워졌고, 저녁 하위 중복이 한 번 났다](https://vortex21997.github.io/posts/week-four-all-slots-filled-evening-repeat/) <sub>2026.12.13</sub>
 - [파일을 고쳤는데 서버가 304 Not Modified를 줄 때: Last-Modified는 초 단위라서 같은 초의 수정이 가려진다](https://vortex21997.github.io/posts/http-304-if-modified-since-same-second/) <sub>2026.12.12</sub>
-- [컴퓨터 시계가 틀리면 https 사이트가 안 열리는 이유: 인증서에는 유효 기간이 있다](https://vortex21997.github.io/posts/wrong-clock-https-certificate-expired/) <sub>2026.12.12</sub>
-- [git pull이 &#39;fatal: refusing to merge unrelated histories&#39;로 거절될 때: 공통 조상이 없다는 뜻](https://vortex21997.github.io/posts/git-refusing-to-merge-unrelated-histories/) <sub>2026.12.12</sub>
-- [컨테이너 안 프로세스가 SIGTERM에 안 죽을 때: PID 1은 핸들러가 없는 신호를 무시한다](https://vortex21997.github.io/posts/pid1-ignores-sigterm-no-handler/) <sub>2026.12.11</sub>
-- [작업 관리자에 프로세스가 수백 개인데 CPU는 왜 거의 놀고 있나: 대부분은 &#39;기다리는 중&#39;이다](https://vortex21997.github.io/posts/many-processes-cpu-idle/) <sub>2026.12.11</sub><!-- BLOG-POST-LIST:END -->
+- [컴퓨터 시계가 틀리면 https 사이트가 안 열리는 이유: 인증서에는 유효 기간이 있다](https://vortex21997.github.io/posts/wrong-clock-https-certificate-expired/) <sub>2026.12.12</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
