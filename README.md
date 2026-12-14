@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [UNIQUE 컬럼인데 NULL이 여러 개 들어갈 때: SQLite는 NULL끼리 서로 다른 값으로 본다](https://vortex21997.github.io/posts/sqlite-unique-allows-multiple-null/) <sub>2026.12.14</sub>
+- [ZIP을 풀었더니 한글 파일 이름이 ╟╤▒█로 깨지는 이유: 이름에 어떤 문자표를 썼는지 적혀 있지 않다](https://vortex21997.github.io/posts/zip-korean-filename-garbled/) <sub>2026.12.14</sub>
+- [/rewind로 코드를 되돌렸는데 파일이 그대로일 때: Claude Code 체크포인트가 못 되돌리는 네 가지](https://vortex21997.github.io/posts/claude-rewind-bash-changes-not-restored/) <sub>2026.12.14</sub>
 - [char 2개와 int 1개짜리 구조체의 sizeof가 6이 아니라 12인 이유: 정렬 패딩을 바이트로 보기](https://vortex21997.github.io/posts/c-struct-sizeof-padding-bytes/) <sub>2026.12.13</sub>
-- [사진의 dpi를 72에서 300으로 바꾸면 더 선명해질까: 픽셀은 그대로, 바뀌는 건 &#39;인쇄 크기&#39; 숫자뿐](https://vortex21997.github.io/posts/dpi-300-does-not-change-pixels/) <sub>2026.12.13</sub>
-- [21칸 중 21칸: 목요일 아침은 채워졌고, 저녁 하위 중복이 한 번 났다](https://vortex21997.github.io/posts/week-four-all-slots-filled-evening-repeat/) <sub>2026.12.13</sub>
-- [파일을 고쳤는데 서버가 304 Not Modified를 줄 때: Last-Modified는 초 단위라서 같은 초의 수정이 가려진다](https://vortex21997.github.io/posts/http-304-if-modified-since-same-second/) <sub>2026.12.12</sub>
-- [컴퓨터 시계가 틀리면 https 사이트가 안 열리는 이유: 인증서에는 유효 기간이 있다](https://vortex21997.github.io/posts/wrong-clock-https-certificate-expired/) <sub>2026.12.12</sub><!-- BLOG-POST-LIST:END -->
+- [사진의 dpi를 72에서 300으로 바꾸면 더 선명해질까: 픽셀은 그대로, 바뀌는 건 &#39;인쇄 크기&#39; 숫자뿐](https://vortex21997.github.io/posts/dpi-300-does-not-change-pixels/) <sub>2026.12.13</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
