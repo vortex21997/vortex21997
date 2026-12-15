@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [스크립트에서 export한 변수가 내 터미널에 안 남는 이유: 자식 프로세스는 환경의 사본만 받는다](https://vortex21997.github.io/posts/script-export-not-kept-in-parent-shell/) <sub>2026.12.15</sub>
+- [첨부파일이 25MB 한도보다 작은데도 메일이 안 가는 이유: 파일은 base64로 약 35% 부푼다](https://vortex21997.github.io/posts/email-attachment-size-limit-base64/) <sub>2026.12.15</sub>
+- [Jekyll 빌드가 성공&lpar;종료 코드 0&rpar;인데 글 제목이 비어 있을 때: 따옴표 없는 콜론의 YAML Exception](https://vortex21997.github.io/posts/jekyll-yaml-exception-build-succeeds-empty-title/) <sub>2026.12.15</sub>
 - [UNIQUE 컬럼인데 NULL이 여러 개 들어갈 때: SQLite는 NULL끼리 서로 다른 값으로 본다](https://vortex21997.github.io/posts/sqlite-unique-allows-multiple-null/) <sub>2026.12.14</sub>
-- [ZIP을 풀었더니 한글 파일 이름이 ╟╤▒█로 깨지는 이유: 이름에 어떤 문자표를 썼는지 적혀 있지 않다](https://vortex21997.github.io/posts/zip-korean-filename-garbled/) <sub>2026.12.14</sub>
-- [/rewind로 코드를 되돌렸는데 파일이 그대로일 때: Claude Code 체크포인트가 못 되돌리는 네 가지](https://vortex21997.github.io/posts/claude-rewind-bash-changes-not-restored/) <sub>2026.12.14</sub>
-- [char 2개와 int 1개짜리 구조체의 sizeof가 6이 아니라 12인 이유: 정렬 패딩을 바이트로 보기](https://vortex21997.github.io/posts/c-struct-sizeof-padding-bytes/) <sub>2026.12.13</sub>
-- [사진의 dpi를 72에서 300으로 바꾸면 더 선명해질까: 픽셀은 그대로, 바뀌는 건 &#39;인쇄 크기&#39; 숫자뿐](https://vortex21997.github.io/posts/dpi-300-does-not-change-pixels/) <sub>2026.12.13</sub><!-- BLOG-POST-LIST:END -->
+- [ZIP을 풀었더니 한글 파일 이름이 ╟╤▒█로 깨지는 이유: 이름에 어떤 문자표를 썼는지 적혀 있지 않다](https://vortex21997.github.io/posts/zip-korean-filename-garbled/) <sub>2026.12.14</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
