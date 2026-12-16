@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [RuntimeError: dictionary changed size during iteration: 딕셔너리를 돌면서 지울 때](https://vortex21997.github.io/posts/python-dict-changed-size-during-iteration/) <sub>2026.12.16</sub>
+- [폴더 속성에서 크기를 보면 왜 오래 걸리나: 폴더 크기는 어디에도 적혀 있지 않다](https://vortex21997.github.io/posts/folder-size-4096-not-contents/) <sub>2026.12.16</sub>
+- [워크플로에 permissions를 한 줄 적었더니 나머지 권한이 사라질 때: &#39;GITHUB_TOKEN Permissions&#39; 로그로 확인하기](https://vortex21997.github.io/posts/actions-permissions-unspecified-become-none/) <sub>2026.12.16</sub>
 - [스크립트에서 export한 변수가 내 터미널에 안 남는 이유: 자식 프로세스는 환경의 사본만 받는다](https://vortex21997.github.io/posts/script-export-not-kept-in-parent-shell/) <sub>2026.12.15</sub>
-- [첨부파일이 25MB 한도보다 작은데도 메일이 안 가는 이유: 파일은 base64로 약 35% 부푼다](https://vortex21997.github.io/posts/email-attachment-size-limit-base64/) <sub>2026.12.15</sub>
-- [Jekyll 빌드가 성공&lpar;종료 코드 0&rpar;인데 글 제목이 비어 있을 때: 따옴표 없는 콜론의 YAML Exception](https://vortex21997.github.io/posts/jekyll-yaml-exception-build-succeeds-empty-title/) <sub>2026.12.15</sub>
-- [UNIQUE 컬럼인데 NULL이 여러 개 들어갈 때: SQLite는 NULL끼리 서로 다른 값으로 본다](https://vortex21997.github.io/posts/sqlite-unique-allows-multiple-null/) <sub>2026.12.14</sub>
-- [ZIP을 풀었더니 한글 파일 이름이 ╟╤▒█로 깨지는 이유: 이름에 어떤 문자표를 썼는지 적혀 있지 않다](https://vortex21997.github.io/posts/zip-korean-filename-garbled/) <sub>2026.12.14</sub><!-- BLOG-POST-LIST:END -->
+- [첨부파일이 25MB 한도보다 작은데도 메일이 안 가는 이유: 파일은 base64로 약 35% 부푼다](https://vortex21997.github.io/posts/email-attachment-size-limit-base64/) <sub>2026.12.15</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
