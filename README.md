@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [메일의 &#39;보낸 사람&#39;은 왜 아무 이름이나 적을 수 있나: 봉투 주소와 From 헤더는 따로다](https://vortex21997.github.io/posts/email-from-address-can-be-forged-smtp/) <sub>2026.12.18</sub>
+- [grep이 아무것도 못 찾았을 뿐인데 스크립트가 멈출 때: 종료 코드 1은 오류가 아니다](https://vortex21997.github.io/posts/grep-no-match-exit-1-set-e/) <sub>2026.12.18</sub>
 - [curl 응답이 깨진 글자로 나올 때: Content-Encoding: gzip과 --compressed](https://vortex21997.github.io/posts/curl-gzip-garbled-content-encoding/) <sub>2026.12.17</sub>
 - [3분짜리 노래가 WAV로는 30MB인데 MP3로는 3MB인 이유: 소리도 초당 비트 수 × 길이다](https://vortex21997.github.io/posts/wav-vs-mp3-size-3min-song/) <sub>2026.12.17</sub>
-- [Codex config.toml에 적은 설정이 안 먹을 때: 값 오타는 에러, 키 오타는 조용히 무시된다](https://vortex21997.github.io/posts/codex-config-toml-typo-key-ignored/) <sub>2026.12.17</sub>
-- [RuntimeError: dictionary changed size during iteration: 딕셔너리를 돌면서 지울 때](https://vortex21997.github.io/posts/python-dict-changed-size-during-iteration/) <sub>2026.12.16</sub>
-- [폴더 속성에서 크기를 보면 왜 오래 걸리나: 폴더 크기는 어디에도 적혀 있지 않다](https://vortex21997.github.io/posts/folder-size-4096-not-contents/) <sub>2026.12.16</sub><!-- BLOG-POST-LIST:END -->
+- [Codex config.toml에 적은 설정이 안 먹을 때: 값 오타는 에러, 키 오타는 조용히 무시된다](https://vortex21997.github.io/posts/codex-config-toml-typo-key-ignored/) <sub>2026.12.17</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
