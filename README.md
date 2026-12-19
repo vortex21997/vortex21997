@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [C 재귀 함수가 에러 메시지도 없이 Segmentation fault&lpar;139&rpar;로 죽는 이유: 스택 8MB를 다 쓴 경우](https://vortex21997.github.io/posts/c-recursion-segfault-stack-8mb/) <sub>2026.12.19</sub>
 - [글자 한 개만 쓴 워드 파일이 왜 5KB~36KB나 될까: .docx는 압축 파일 묶음](https://vortex21997.github.io/posts/docx-one-character-file-size-zip/) <sub>2026.12.19</sub>
 - [스크립트가 있는데 &#39;required file not found&#39;로 안 돌 때: 셔뱅 끝의 CRLF&lpar;\r&rpar;](https://vortex21997.github.io/posts/crlf-shell-script-required-file-not-found/) <sub>2026.12.19</sub>
 - [SQLite INTEGER 컬럼에 &#39;abc&#39;가 에러 없이 들어갈 때: 컬럼 타입은 &#39;선호&#39;일 뿐이다](https://vortex21997.github.io/posts/sqlite-integer-column-accepts-text-type-affinity/) <sub>2026.12.18</sub>
-- [메일의 &#39;보낸 사람&#39;은 왜 아무 이름이나 적을 수 있나: 봉투 주소와 From 헤더는 따로다](https://vortex21997.github.io/posts/email-from-address-can-be-forged-smtp/) <sub>2026.12.18</sub>
-- [grep이 아무것도 못 찾았을 뿐인데 스크립트가 멈출 때: 종료 코드 1은 오류가 아니다](https://vortex21997.github.io/posts/grep-no-match-exit-1-set-e/) <sub>2026.12.18</sub><!-- BLOG-POST-LIST:END -->
+- [메일의 &#39;보낸 사람&#39;은 왜 아무 이름이나 적을 수 있나: 봉투 주소와 From 헤더는 따로다](https://vortex21997.github.io/posts/email-from-address-can-be-forged-smtp/) <sub>2026.12.18</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
