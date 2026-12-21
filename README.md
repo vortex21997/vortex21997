@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [충전기 W 숫자는 무엇의 곱인가: 같은 케이블인데 100W 충전기가 느린 이유](https://vortex21997.github.io/posts/charger-watt-voltage-times-current/) <sub>2026.12.21</sub>
+- [CLAUDE.md에 @파일을 적었는데 내용이 안 들어올 때: 백틱 안과 공백 경로는 import되지 않는다](https://vortex21997.github.io/posts/claude-md-import-not-loaded-backtick-space-path/) <sub>2026.12.21</sub>
 - [float&lpar;&#39;nan&#39;&rpar; == float&lpar;&#39;nan&#39;&rpar;이 False인 이유: NaN은 자기 자신과도 같지 않다](https://vortex21997.github.io/posts/float-nan-not-equal-itself/) <sub>2026.12.20</sub>
 - [엑셀에서 CSV를 열었더니 104만 행에서 끊기는 이유: 행 번호가 2의 20제곱까지뿐이다](https://vortex21997.github.io/posts/excel-1048576-rows-limit-csv/) <sub>2026.12.20</sub>
-- [21칸 중 21칸, 두 주째: 저녁 하위 중복은 되풀이되지 않았다](https://vortex21997.github.io/posts/week-five-evening-repeat-not-recurred/) <sub>2026.12.20</sub>
-- [C 재귀 함수가 에러 메시지도 없이 Segmentation fault&lpar;139&rpar;로 죽는 이유: 스택 8MB를 다 쓴 경우](https://vortex21997.github.io/posts/c-recursion-segfault-stack-8mb/) <sub>2026.12.19</sub>
-- [글자 한 개만 쓴 워드 파일이 왜 5KB~36KB나 될까: .docx는 압축 파일 묶음](https://vortex21997.github.io/posts/docx-one-character-file-size-zip/) <sub>2026.12.19</sub><!-- BLOG-POST-LIST:END -->
+- [21칸 중 21칸, 두 주째: 저녁 하위 중복은 되풀이되지 않았다](https://vortex21997.github.io/posts/week-five-evening-repeat-not-recurred/) <sub>2026.12.20</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
