@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [TypeError: unhashable type: &#39;list&#39;가 날 때: 딕셔너리 키와 set 원소가 바뀌면 안 되는 이유](https://vortex21997.github.io/posts/python-unhashable-type-list-dict-key/) <sub>2026.12.21</sub>
 - [충전기 W 숫자는 무엇의 곱인가: 같은 케이블인데 100W 충전기가 느린 이유](https://vortex21997.github.io/posts/charger-watt-voltage-times-current/) <sub>2026.12.21</sub>
 - [CLAUDE.md에 @파일을 적었는데 내용이 안 들어올 때: 백틱 안과 공백 경로는 import되지 않는다](https://vortex21997.github.io/posts/claude-md-import-not-loaded-backtick-space-path/) <sub>2026.12.21</sub>
 - [float&lpar;&#39;nan&#39;&rpar; == float&lpar;&#39;nan&#39;&rpar;이 False인 이유: NaN은 자기 자신과도 같지 않다](https://vortex21997.github.io/posts/float-nan-not-equal-itself/) <sub>2026.12.20</sub>
-- [엑셀에서 CSV를 열었더니 104만 행에서 끊기는 이유: 행 번호가 2의 20제곱까지뿐이다](https://vortex21997.github.io/posts/excel-1048576-rows-limit-csv/) <sub>2026.12.20</sub>
-- [21칸 중 21칸, 두 주째: 저녁 하위 중복은 되풀이되지 않았다](https://vortex21997.github.io/posts/week-five-evening-repeat-not-recurred/) <sub>2026.12.20</sub><!-- BLOG-POST-LIST:END -->
+- [엑셀에서 CSV를 열었더니 104만 행에서 끊기는 이유: 행 번호가 2의 20제곱까지뿐이다](https://vortex21997.github.io/posts/excel-1048576-rows-limit-csv/) <sub>2026.12.20</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
