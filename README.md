@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [휴지통에 넣은 파일은 어디에 있나: 지운 게 아니라 다른 폴더로 옮긴 것](https://vortex21997.github.io/posts/trash-is-move-not-delete/) <sub>2026.12.23</sub>
+- [Actions의 if가 조건과 상관없이 항상 실행될 때: ${{ }} 바깥에 글자가 붙어 있는지 보기](https://vortex21997.github.io/posts/actions-if-always-true-extra-characters-around-expression/) <sub>2026.12.23</sub>
 - [EXPLAIN QUERY PLAN에 USE TEMP B-TREE FOR ORDER BY가 뜰 때: 인덱스가 있어도 정렬을 따로 하는 경우](https://vortex21997.github.io/posts/sqlite-use-temp-btree-for-order-by/) <sub>2026.12.22</sub>
 - [한글 도메인을 xn--bj0bj06e.com 같은 주소로 바꾸는 이유: 주소창엔 한글, 통신엔 영문자와 숫자만](https://vortex21997.github.io/posts/korean-domain-punycode-xn/) <sub>2026.12.22</sub>
-- [Jekyll 글이 빌드 경고 없이 사이트에서 빠질 때: _posts 파일명이 YYYY-MM-DD-제목 형식이 아니라서](https://vortex21997.github.io/posts/jekyll-post-filename-silently-ignored-underscore/) <sub>2026.12.22</sub>
-- [TypeError: unhashable type: &#39;list&#39;가 날 때: 딕셔너리 키와 set 원소가 바뀌면 안 되는 이유](https://vortex21997.github.io/posts/python-unhashable-type-list-dict-key/) <sub>2026.12.21</sub>
-- [충전기 W 숫자는 무엇의 곱인가: 같은 케이블인데 100W 충전기가 느린 이유](https://vortex21997.github.io/posts/charger-watt-voltage-times-current/) <sub>2026.12.21</sub><!-- BLOG-POST-LIST:END -->
+- [Jekyll 글이 빌드 경고 없이 사이트에서 빠질 때: _posts 파일명이 YYYY-MM-DD-제목 형식이 아니라서](https://vortex21997.github.io/posts/jekyll-post-filename-silently-ignored-underscore/) <sub>2026.12.22</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
