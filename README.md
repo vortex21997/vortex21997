@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [rm으로 지웠는데 파일 내용이 그대로 남아 있을 때: 하드 링크와 링크 개수&lpar;st_nlink&rpar;](https://vortex21997.github.io/posts/hard-link-rm-file-still-exists-st-nlink/) <sub>2026.12.24</sub>
 - [CPU가 3GHz라는 건 1초에 30억 번 무엇을 한다는 뜻인가: 같은 클럭에서 곱셈이 3배 차이 나는 이유](https://vortex21997.github.io/posts/cpu-ghz-same-clock-different-speed/) <sub>2026.12.24</sub>
 - [codex exec가 &#39;Not inside a trusted directory and --skip-git-repo-check was not specified.&#39;로 멈출 때](https://vortex21997.github.io/posts/codex-exec-not-inside-a-trusted-directory/) <sub>2026.12.24</sub>
 - [1MB가 넘는 업로드만 정확히 1초 늦을 때: curl의 Expect: 100-continue](https://vortex21997.github.io/posts/curl-expect-100-continue-one-second-delay/) <sub>2026.12.23</sub>
-- [휴지통에 넣은 파일은 어디에 있나: 지운 게 아니라 다른 폴더로 옮긴 것](https://vortex21997.github.io/posts/trash-is-move-not-delete/) <sub>2026.12.23</sub>
-- [Actions의 if가 조건과 상관없이 항상 실행될 때: ${{ }} 바깥에 글자가 붙어 있는지 보기](https://vortex21997.github.io/posts/actions-if-always-true-extra-characters-around-expression/) <sub>2026.12.23</sub><!-- BLOG-POST-LIST:END -->
+- [휴지통에 넣은 파일은 어디에 있나: 지운 게 아니라 다른 폴더로 옮긴 것](https://vortex21997.github.io/posts/trash-is-move-not-delete/) <sub>2026.12.23</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
