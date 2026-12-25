@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [재귀 피보나치 fib&lpar;30&rpar;이 호출 269만 번인 이유: 같은 계산을 반복하는 걸 세어 보기](https://vortex21997.github.io/posts/fib-recursion-call-count-memoization/) <sub>2026.12.25</sub>
 - [주소에 google.com이 보이는데 엉뚱한 사이트로 갈 때: URL의 @ 앞은 주소가 아니다](https://vortex21997.github.io/posts/url-at-sign-real-host-after-at/) <sub>2026.12.25</sub>
 - [gh pr list가 &#39;HTTP 403: GitHub GraphQL is not available&#39;로 실패할 때: REST만 되는 서브커맨드 가려내기](https://vortex21997.github.io/posts/gh-graphql-not-available-403-rest/) <sub>2026.12.25</sub>
 - [rm으로 지웠는데 파일 내용이 그대로 남아 있을 때: 하드 링크와 링크 개수&lpar;st_nlink&rpar;](https://vortex21997.github.io/posts/hard-link-rm-file-still-exists-st-nlink/) <sub>2026.12.24</sub>
-- [CPU가 3GHz라는 건 1초에 30억 번 무엇을 한다는 뜻인가: 같은 클럭에서 곱셈이 3배 차이 나는 이유](https://vortex21997.github.io/posts/cpu-ghz-same-clock-different-speed/) <sub>2026.12.24</sub>
-- [codex exec가 &#39;Not inside a trusted directory and --skip-git-repo-check was not specified.&#39;로 멈출 때](https://vortex21997.github.io/posts/codex-exec-not-inside-a-trusted-directory/) <sub>2026.12.24</sub><!-- BLOG-POST-LIST:END -->
+- [CPU가 3GHz라는 건 1초에 30억 번 무엇을 한다는 뜻인가: 같은 클럭에서 곱셈이 3배 차이 나는 이유](https://vortex21997.github.io/posts/cpu-ghz-same-clock-different-speed/) <sub>2026.12.24</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
