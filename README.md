@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [파이썬 정수는 왜 오버플로가 나지 않을까: 30비트씩 이어 붙이는 int를 sys.getsizeof로 보기](https://vortex21997.github.io/posts/python-int-no-overflow-30-bit-digits/) <sub>2026.12.26</sub>
 - [CPU 사용률 100%는 무엇이 100%라는 뜻일까: 코어 4개 중 1개만 일해도 25%](https://vortex21997.github.io/posts/cpu-usage-100-percent-means-all-cores/) <sub>2026.12.26</sub>
 - [git checkout이 &#39;Your local changes would be overwritten by checkout&#39;로 막힐 때: 어떤 파일은 되고 어떤 파일은 안 되는 이유](https://vortex21997.github.io/posts/git-checkout-local-changes-would-be-overwritten/) <sub>2026.12.26</sub>
 - [재귀 피보나치 fib&lpar;30&rpar;이 호출 269만 번인 이유: 같은 계산을 반복하는 걸 세어 보기](https://vortex21997.github.io/posts/fib-recursion-call-count-memoization/) <sub>2026.12.25</sub>
-- [주소에 google.com이 보이는데 엉뚱한 사이트로 갈 때: URL의 @ 앞은 주소가 아니다](https://vortex21997.github.io/posts/url-at-sign-real-host-after-at/) <sub>2026.12.25</sub>
-- [gh pr list가 &#39;HTTP 403: GitHub GraphQL is not available&#39;로 실패할 때: REST만 되는 서브커맨드 가려내기](https://vortex21997.github.io/posts/gh-graphql-not-available-403-rest/) <sub>2026.12.25</sub><!-- BLOG-POST-LIST:END -->
+- [주소에 google.com이 보이는데 엉뚱한 사이트로 갈 때: URL의 @ 앞은 주소가 아니다](https://vortex21997.github.io/posts/url-at-sign-real-host-after-at/) <sub>2026.12.25</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
