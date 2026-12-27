@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [파일 수정 날짜가 1970년 1월 1일로 뜨는 이유: 컴퓨터는 시각을 &#39;0초&#39;부터 센 숫자로 저장한다](https://vortex21997.github.io/posts/file-date-1970-unix-epoch/) <sub>2026.12.27</sub>
+- [21칸 중 21칸, 세 주째: 이번 주도 _posts 밖은 건드리지 않았다](https://vortex21997.github.io/posts/week-seven-all-slots-filled-nothing-outside-posts/) <sub>2026.12.27</sub>
 - [파이썬 정수는 왜 오버플로가 나지 않을까: 30비트씩 이어 붙이는 int를 sys.getsizeof로 보기](https://vortex21997.github.io/posts/python-int-no-overflow-30-bit-digits/) <sub>2026.12.26</sub>
 - [CPU 사용률 100%는 무엇이 100%라는 뜻일까: 코어 4개 중 1개만 일해도 25%](https://vortex21997.github.io/posts/cpu-usage-100-percent-means-all-cores/) <sub>2026.12.26</sub>
-- [git checkout이 &#39;Your local changes would be overwritten by checkout&#39;로 막힐 때: 어떤 파일은 되고 어떤 파일은 안 되는 이유](https://vortex21997.github.io/posts/git-checkout-local-changes-would-be-overwritten/) <sub>2026.12.26</sub>
-- [재귀 피보나치 fib&lpar;30&rpar;이 호출 269만 번인 이유: 같은 계산을 반복하는 걸 세어 보기](https://vortex21997.github.io/posts/fib-recursion-call-count-memoization/) <sub>2026.12.25</sub>
-- [주소에 google.com이 보이는데 엉뚱한 사이트로 갈 때: URL의 @ 앞은 주소가 아니다](https://vortex21997.github.io/posts/url-at-sign-real-host-after-at/) <sub>2026.12.25</sub><!-- BLOG-POST-LIST:END -->
+- [git checkout이 &#39;Your local changes would be overwritten by checkout&#39;로 막힐 때: 어떤 파일은 되고 어떤 파일은 안 되는 이유](https://vortex21997.github.io/posts/git-checkout-local-changes-would-be-overwritten/) <sub>2026.12.26</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
