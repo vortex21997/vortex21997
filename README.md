@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [아이폰 &#39;비공개 Wi-Fi 주소&#39;는 무엇을 숨기나: MAC 주소의 두 번째 비트가 1이면 가짜 주소](https://vortex21997.github.io/posts/mac-address-private-wifi-address/) <sub>2026.12.28</sub>
+- [paths를 건 .claude/rules 규칙이 안 불러와질 때: sed -i로 고치면 로드되지 않는다](https://vortex21997.github.io/posts/claude-path-scoped-rules-sed-not-loaded/) <sub>2026.12.28</sub>
 - [서버 파일을 고쳤는데 브라우저가 옛날 파일을 쓸 때: Cache-Control max-age 안에서는 요청이 서버까지 가지 않는다](https://vortex21997.github.io/posts/cache-control-max-age-no-request-sent/) <sub>2026.12.27</sub>
 - [파일 수정 날짜가 1970년 1월 1일로 뜨는 이유: 컴퓨터는 시각을 &#39;0초&#39;부터 센 숫자로 저장한다](https://vortex21997.github.io/posts/file-date-1970-unix-epoch/) <sub>2026.12.27</sub>
-- [21칸 중 21칸, 세 주째: 이번 주도 _posts 밖은 건드리지 않았다](https://vortex21997.github.io/posts/week-seven-all-slots-filled-nothing-outside-posts/) <sub>2026.12.27</sub>
-- [파이썬 정수는 왜 오버플로가 나지 않을까: 30비트씩 이어 붙이는 int를 sys.getsizeof로 보기](https://vortex21997.github.io/posts/python-int-no-overflow-30-bit-digits/) <sub>2026.12.26</sub>
-- [CPU 사용률 100%는 무엇이 100%라는 뜻일까: 코어 4개 중 1개만 일해도 25%](https://vortex21997.github.io/posts/cpu-usage-100-percent-means-all-cores/) <sub>2026.12.26</sub><!-- BLOG-POST-LIST:END -->
+- [21칸 중 21칸, 세 주째: 이번 주도 _posts 밖은 건드리지 않았다](https://vortex21997.github.io/posts/week-seven-all-slots-filled-nothing-outside-posts/) <sub>2026.12.27</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
