@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [SQLite에서 행을 지웠는데 .db 파일 크기가 그대로일 때: freelist와 VACUUM](https://vortex21997.github.io/posts/sqlite-delete-file-size-not-shrinking-vacuum/) <sub>2026.12.29</sub>
 - [ls에 .bashrc가 안 보이는 이유: 리눅스의 숨김 파일은 속성이 아니라 이름이 점&lpar;.&rpar;으로 시작하는 것뿐이다](https://vortex21997.github.io/posts/dotfile-hidden-by-name-not-attribute/) <sub>2026.12.29</sub>
 - [html-proofer에 &#39;internal image ... does not exist&#39;가 뜰 때: Jekyll 빌드는 조용히 성공한다](https://vortex21997.github.io/posts/htmlproofer-internal-image-does-not-exist-case/) <sub>2026.12.29</sub>
 - [cp: cannot create regular file: Text file busy: 실행 중인 파일은 덮어쓸 수 없고 교체만 된다](https://vortex21997.github.io/posts/etxtbsy-text-file-busy-running-binary/) <sub>2026.12.28</sub>
-- [아이폰 &#39;비공개 Wi-Fi 주소&#39;는 무엇을 숨기나: MAC 주소의 두 번째 비트가 1이면 가짜 주소](https://vortex21997.github.io/posts/mac-address-private-wifi-address/) <sub>2026.12.28</sub>
-- [paths를 건 .claude/rules 규칙이 안 불러와질 때: sed -i로 고치면 로드되지 않는다](https://vortex21997.github.io/posts/claude-path-scoped-rules-sed-not-loaded/) <sub>2026.12.28</sub><!-- BLOG-POST-LIST:END -->
+- [아이폰 &#39;비공개 Wi-Fi 주소&#39;는 무엇을 숨기나: MAC 주소의 두 번째 비트가 1이면 가짜 주소](https://vortex21997.github.io/posts/mac-address-private-wifi-address/) <sub>2026.12.28</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
