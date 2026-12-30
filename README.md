@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [list.append를 한 번 할 때마다 메모리가 늘진 않는다: getsizeof가 1, 5, 9, 17에서만 뛰는 이유](https://vortex21997.github.io/posts/python-list-append-overallocation-getsizeof/) <sub>2026.12.30</sub>
 - [메모리가 다 차면 프로그램이 느려지다 말고 갑자기 &#39;Killed&#39;로 사라지는 이유](https://vortex21997.github.io/posts/out-of-memory-process-killed-exit-137/) <sub>2026.12.30</sub>
 - [Actions 매트릭스에서 python-version 3.10이 3.1로 바뀔 때: 따옴표 없는 버전은 숫자다](https://vortex21997.github.io/posts/actions-yaml-version-3-10-becomes-3-1/) <sub>2026.12.30</sub>
 - [SQLite에서 행을 지웠는데 .db 파일 크기가 그대로일 때: freelist와 VACUUM](https://vortex21997.github.io/posts/sqlite-delete-file-size-not-shrinking-vacuum/) <sub>2026.12.29</sub>
-- [ls에 .bashrc가 안 보이는 이유: 리눅스의 숨김 파일은 속성이 아니라 이름이 점&lpar;.&rpar;으로 시작하는 것뿐이다](https://vortex21997.github.io/posts/dotfile-hidden-by-name-not-attribute/) <sub>2026.12.29</sub>
-- [html-proofer에 &#39;internal image ... does not exist&#39;가 뜰 때: Jekyll 빌드는 조용히 성공한다](https://vortex21997.github.io/posts/htmlproofer-internal-image-does-not-exist-case/) <sub>2026.12.29</sub><!-- BLOG-POST-LIST:END -->
+- [ls에 .bashrc가 안 보이는 이유: 리눅스의 숨김 파일은 속성이 아니라 이름이 점&lpar;.&rpar;으로 시작하는 것뿐이다](https://vortex21997.github.io/posts/dotfile-hidden-by-name-not-attribute/) <sub>2026.12.29</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
