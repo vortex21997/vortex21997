@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [와이파이 이름만 바꿨는데 비밀번호를 다시 입력하라고 하는 이유: 이름이 키 계산에 들어간다](https://vortex21997.github.io/posts/wifi-rename-ssid-reconnect-password/) <sub>2026.12.31</sub>
+- [codex mcp add를 같은 이름으로 다시 하면 에러 없이 덮어쓴다: startup_timeout_sec와 enabled_tools가 사라진 이유](https://vortex21997.github.io/posts/codex-mcp-add-overwrites-existing-server/) <sub>2026.12.31</sub>
 - [list.append를 한 번 할 때마다 메모리가 늘진 않는다: getsizeof가 1, 5, 9, 17에서만 뛰는 이유](https://vortex21997.github.io/posts/python-list-append-overallocation-getsizeof/) <sub>2026.12.30</sub>
 - [메모리가 다 차면 프로그램이 느려지다 말고 갑자기 &#39;Killed&#39;로 사라지는 이유](https://vortex21997.github.io/posts/out-of-memory-process-killed-exit-137/) <sub>2026.12.30</sub>
-- [Actions 매트릭스에서 python-version 3.10이 3.1로 바뀔 때: 따옴표 없는 버전은 숫자다](https://vortex21997.github.io/posts/actions-yaml-version-3-10-becomes-3-1/) <sub>2026.12.30</sub>
-- [SQLite에서 행을 지웠는데 .db 파일 크기가 그대로일 때: freelist와 VACUUM](https://vortex21997.github.io/posts/sqlite-delete-file-size-not-shrinking-vacuum/) <sub>2026.12.29</sub>
-- [ls에 .bashrc가 안 보이는 이유: 리눅스의 숨김 파일은 속성이 아니라 이름이 점&lpar;.&rpar;으로 시작하는 것뿐이다](https://vortex21997.github.io/posts/dotfile-hidden-by-name-not-attribute/) <sub>2026.12.29</sub><!-- BLOG-POST-LIST:END -->
+- [Actions 매트릭스에서 python-version 3.10이 3.1로 바뀔 때: 따옴표 없는 버전은 숫자다](https://vortex21997.github.io/posts/actions-yaml-version-3-10-becomes-3-1/) <sub>2026.12.30</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
