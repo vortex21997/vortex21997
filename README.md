@@ -45,11 +45,11 @@ location: Korea
 ### ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [엑셀에 16자리 카드 번호를 붙여넣었더니 끝이 0으로 바뀌는 이유: 엑셀은 숫자를 15자리까지만 기억한다](https://vortex21997.github.io/posts/excel-long-number-last-digits-zero/) <sub>2027.01.02</sub>
+- [git push가 &#39;error: src refspec main does not match any&#39;로 실패할 때: 로컬에 main이라는 브랜치가 없다](https://vortex21997.github.io/posts/git-push-src-refspec-does-not-match-any/) <sub>2027.01.02</sub>
 - [subprocess의 wait&lpar;&rpar;가 영원히 끝나지 않을 때: 파이프 버퍼 64KiB가 차면 자식은 write에서 멈춘다](https://vortex21997.github.io/posts/subprocess-wait-hangs-pipe-buffer-64kib/) <sub>2027.01.01</sub>
 - [파일 이름만 바꿨는데 &#39;수정한 날짜&#39;가 그대로인 이유: 이름은 파일 안이 아니라 폴더에 적혀 있다](https://vortex21997.github.io/posts/rename-file-modified-date-unchanged/) <sub>2027.01.01</sub>
-- [git log --since=&#39;2026-12-31 12:00&#39;이 환경마다 다른 커밋을 보여줄 때: 오프셋 없는 시각은 로컬 시간대다](https://vortex21997.github.io/posts/git-log-since-local-timezone-differs/) <sub>2027.01.01</sub>
-- [바이트 0xFF를 printf로 찍었더니 ffffffff가 나오는 이유: char의 부호 확장](https://vortex21997.github.io/posts/c-char-0xff-prints-ffffffff-sign-extension/) <sub>2026.12.31</sub>
-- [와이파이 이름만 바꿨는데 비밀번호를 다시 입력하라고 하는 이유: 이름이 키 계산에 들어간다](https://vortex21997.github.io/posts/wifi-rename-ssid-reconnect-password/) <sub>2026.12.31</sub><!-- BLOG-POST-LIST:END -->
+- [git log --since=&#39;2026-12-31 12:00&#39;이 환경마다 다른 커밋을 보여줄 때: 오프셋 없는 시각은 로컬 시간대다](https://vortex21997.github.io/posts/git-log-since-local-timezone-differs/) <sub>2027.01.01</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그 전체 글 보기](https://vortex21997.github.io)
 
